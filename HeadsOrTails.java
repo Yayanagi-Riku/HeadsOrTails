@@ -1,5 +1,5 @@
 import java.util.Random;
-public class HeadOrTails {
+public class HeadsOrTails {
     public static void main(String[] args){
 	System.out.println("Tossing a coin...");
 	String[] coinSides = {"Heads", "Tails"};
@@ -19,5 +19,11 @@ public class HeadOrTails {
 	    }
 	}
 	System.out.println("Heads: " + headsCount + ", Tails: " + tailsCount);
+
+	if (headsCount > tailsCount) {
+            System.out.println("You won");
+        } else {
+            System.out.println("You lost");
+        }
     }
 }
